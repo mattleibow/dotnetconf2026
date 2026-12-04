@@ -13,7 +13,7 @@ conference/
 
 ## conference.json
 
-- `cities`: ID, name, date, venue and registration link.
+- `cities`: ID, name, date, venue and registration link (`null` when the website no longer provides one).
 - `sessions`: one entry per scheduled session **per city**, so a talk given in two cities has two IDs (such as `durban-…` and `cape-town-…`). Repeated titles within a city receive a start-time and track suffix to keep their IDs unique. Each has `start`/`end` (ISO 8601 with a `+02:00` offset), `track`, `speakerIds`, and `kind` (`session` for talks, `general` for registration, lunch and so on). Each talk in a lightning round is its own session.
 - `speakers`: name, tagline, social links, and the cities they speak in.
 - `venues`: one per city, with address, latitude/longitude, and map link.
@@ -36,6 +36,8 @@ dotnet run data/ImportConference.cs
 ```
 
 It deletes and rewrites `conference/`. Review the changes with `git diff`; if a run fails or the site is down, `git restore data/conference` brings the previous snapshot back.
+
+The current site no longer has registration links for completed cities, so the importer currently fails on those cards. It also infers lightning-talk end times from the next start rather than the published duration.
 
 Speaker references and biographies use exact name matches first, then a unique case-insensitive contains match (in either direction) to tolerate differences such as a `Dr` prefix. Contains matches are logged; ambiguous matches stop the import.
 

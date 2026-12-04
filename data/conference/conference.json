@@ -9,14 +9,14 @@
       "name": "Durban",
       "date": "2026-11-21",
       "venueId": "richfield-campus-umhlanga",
-      "registrationUrl": "https://www.quicket.co.za/events/406763-data-ai-community-day-durban-encore-net-conf-community-edition-south-africa/?ref=link-campaign\u0026lc=msdug#/"
+      "registrationUrl": null
     },
     {
       "id": "cape-town",
       "name": "Cape Town",
       "date": "2026-11-28",
       "venueId": "bbd-cape-town",
-      "registrationUrl": "https://www.quicket.co.za/events/400517-net-conf-2026-community-edition-south-africa-cape-town/#/"
+      "registrationUrl": null
     },
     {
       "id": "bloemfontein",
@@ -461,7 +461,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T10:25:00\u002B02:00",
       "end": "2026-11-28T11:10:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "matthew-leibowitz"
       ],
@@ -476,7 +476,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T10:25:00\u002B02:00",
       "end": "2026-11-28T11:10:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "wesley-sing"
       ],
@@ -491,7 +491,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T11:20:00\u002B02:00",
       "end": "2026-11-28T12:05:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "niels-berglund"
       ],
@@ -501,19 +501,19 @@
       "content": "sessions/cape-town-the-agent-is-just-a-loop-building-ai-agents-in-c-with-microsoft-agent-framework.md"
     },
     {
-      "id": "cape-town-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains",
-      "title": "Arduino Meets Its Sharper Half: An Edge HMI on Two Brains",
+      "id": "cape-town-build-apps-where-your-data-lives-getting-started-with-microsoft-fabric-apps",
+      "title": "Build Apps Where Your Data Lives: Getting Started with Microsoft Fabric Apps",
       "cityId": "cape-town",
       "start": "2026-11-28T11:20:00\u002B02:00",
       "end": "2026-11-28T12:05:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
-        "allan-pead"
+        "huguette-mbuyu"
       ],
       "note": null,
       "kind": "session",
       "hasAbstract": true,
-      "content": "sessions/cape-town-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains.md"
+      "content": "sessions/cape-town-build-apps-where-your-data-lives-getting-started-with-microsoft-fabric-apps.md"
     },
     {
       "id": "cape-town-rag-in-the-real-world-guardrails-semantic-caching-and-security-for-production-ai",
@@ -521,7 +521,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T12:15:00\u002B02:00",
       "end": "2026-11-28T13:00:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "abed-matini"
       ],
@@ -534,9 +534,9 @@
       "id": "cape-town-second-brain-sharper-agent-feeding-your-net-knowledge-to-github-copilot-cli",
       "title": "Second Brain, Sharper Agent: Feeding Your .NET Knowledge to GitHub Copilot CLI",
       "cityId": "cape-town",
-      "start": "2026-11-28T12:30:00\u002B02:00",
-      "end": "2026-11-28T12:45:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-11-28T12:15:00\u002B02:00",
+      "end": "2026-11-28T12:30:00\u002B02:00",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "malachi-mathins"
       ],
@@ -551,7 +551,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T12:45:00\u002B02:00",
       "end": "2026-11-28T13:00:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "wesley-sing"
       ],
@@ -579,7 +579,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T14:00:00\u002B02:00",
       "end": "2026-11-28T14:45:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "richard-basson"
       ],
@@ -594,7 +594,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T14:00:00\u002B02:00",
       "end": "2026-11-28T14:45:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "racheline-mouyana"
       ],
@@ -609,7 +609,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T14:55:00\u002B02:00",
       "end": "2026-11-28T15:40:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "neil-thompson"
       ],
@@ -624,7 +624,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T14:55:00\u002B02:00",
       "end": "2026-11-28T15:40:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "wayne-munro"
       ],
@@ -639,7 +639,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T15:50:00\u002B02:00",
       "end": "2026-11-28T16:35:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
         "dr-rendani-kruger"
       ],
@@ -649,27 +649,12 @@
       "content": "sessions/cape-town-secure-by-design-usable-by-default-in-the-age-of-ai.md"
     },
     {
-      "id": "cape-town-if-ai-knows-everything-what-do-i-know",
-      "title": "If AI Knows Everything, What Do I Know?",
-      "cityId": "cape-town",
-      "start": "2026-11-28T15:50:00\u002B02:00",
-      "end": "2026-11-28T16:05:00\u002B02:00",
-      "track": "Track 2",
-      "speakerIds": [
-        "chiedza-kapfunde"
-      ],
-      "note": null,
-      "kind": "session",
-      "hasAbstract": true,
-      "content": "sessions/cape-town-if-ai-knows-everything-what-do-i-know.md"
-    },
-    {
       "id": "cape-town-boxing-without-buttons-building-a-motion-controlled-browser-game",
       "title": "Boxing Without Buttons: Building a Motion-Controlled Browser Game",
       "cityId": "cape-town",
-      "start": "2026-11-28T16:05:00\u002B02:00",
-      "end": "2026-11-28T16:20:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-11-28T15:50:00\u002B02:00",
+      "end": "2026-11-28T16:05:00\u002B02:00",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "malachi-mathins",
         "hayden-sassman"
@@ -685,7 +670,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T16:20:00\u002B02:00",
       "end": "2026-11-28T16:35:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "ethan-buckle"
       ],
@@ -695,19 +680,19 @@
       "content": "sessions/cape-town-great-prompts-wrong-model-the-missing-half-for-getting-value-from-ai.md"
     },
     {
-      "id": "cape-town-build-apps-where-your-data-lives-getting-started-with-microsoft-fabric-apps",
-      "title": "Build Apps Where Your Data Lives: Getting Started with Microsoft Fabric Apps",
+      "id": "cape-town-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains",
+      "title": "Arduino Meets Its Sharper Half: An Edge HMI on Two Brains",
       "cityId": "cape-town",
       "start": "2026-11-28T16:45:00\u002B02:00",
       "end": "2026-11-28T17:30:00\u002B02:00",
-      "track": "Track 1",
+      "track": "Track 1 \u00B7 Floor 2",
       "speakerIds": [
-        "huguette-mbuyu"
+        "allan-pead"
       ],
       "note": null,
       "kind": "session",
       "hasAbstract": true,
-      "content": "sessions/cape-town-build-apps-where-your-data-lives-getting-started-with-microsoft-fabric-apps.md"
+      "content": "sessions/cape-town-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains.md"
     },
     {
       "id": "cape-town-a-case-study-in-sovereignty-the-illusion-of-control",
@@ -715,7 +700,7 @@
       "cityId": "cape-town",
       "start": "2026-11-28T16:45:00\u002B02:00",
       "end": "2026-11-28T17:30:00\u002B02:00",
-      "track": "Track 2",
+      "track": "Track 2 \u00B7 Floor 3",
       "speakerIds": [
         "nicolas-blank"
       ],
@@ -738,18 +723,31 @@
       "content": "sessions/bloemfontein-arrival-registration.md"
     },
     {
+      "id": "bloemfontein-welcome-by-prof-em-masinde",
+      "title": "Welcome by Prof EM Masinde",
+      "cityId": "bloemfontein",
+      "start": "2026-12-05T09:30:00\u002B02:00",
+      "end": "2026-12-05T09:50:00\u002B02:00",
+      "track": "Room 1",
+      "speakerIds": [],
+      "note": "Dean, Faculty of Engineering, Built Environment and Information Technology; Room 1: Japie van Lill Auditorium",
+      "kind": "general",
+      "hasAbstract": false,
+      "content": "sessions/bloemfontein-welcome-by-prof-em-masinde.md"
+    },
+    {
       "id": "bloemfontein-keynote-welcome-to-net-11",
       "title": "Keynote: Welcome to .NET 11",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T09:30:00\u002B02:00",
-      "end": "2026-12-05T10:15:00\u002B02:00",
-      "track": null,
+      "start": "2026-12-05T09:50:00\u002B02:00",
+      "end": "2026-12-05T10:35:00\u002B02:00",
+      "track": "Room 1",
       "speakerIds": [
         "allan-pead",
         "matthew-leibowitz",
         "neil-thompson"
       ],
-      "note": null,
+      "note": "Room 1: Japie van Lill Auditorium",
       "kind": "session",
       "hasAbstract": false,
       "content": "sessions/bloemfontein-keynote-welcome-to-net-11.md"
@@ -758,9 +756,9 @@
       "id": "bloemfontein-agents-building-agentic-apps-ai-goes-mobile-with-net-maui",
       "title": "Agents Building Agentic Apps: AI Goes Mobile with .NET MAUI",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T10:25:00\u002B02:00",
-      "end": "2026-12-05T11:10:00\u002B02:00",
-      "track": "Track 1",
+      "start": "2026-12-05T10:45:00\u002B02:00",
+      "end": "2026-12-05T11:30:00\u002B02:00",
+      "track": "Room 1",
       "speakerIds": [
         "matthew-leibowitz"
       ],
@@ -770,40 +768,42 @@
       "content": "sessions/bloemfontein-agents-building-agentic-apps-ai-goes-mobile-with-net-maui.md"
     },
     {
-      "id": "bloemfontein-session-to-be-announced",
-      "title": "Session to be announced",
+      "id": "bloemfontein-open-all-the-way-down-open-source-ai-from-models-to-chips",
+      "title": "Open All the Way Down: Open-Source AI from Models to Chips",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T10:25:00\u002B02:00",
-      "end": "2026-12-05T11:10:00\u002B02:00",
-      "track": "Track 2",
-      "speakerIds": [],
-      "note": null,
-      "kind": "general",
-      "hasAbstract": false,
-      "content": "sessions/bloemfontein-session-to-be-announced.md"
-    },
-    {
-      "id": "bloemfontein-the-agent-is-just-a-loop-building-ai-agents-in-c-with-microsoft-agent-framework",
-      "title": "The Agent Is Just a Loop: Building AI Agents in C# With Microsoft Agent Framework",
-      "cityId": "bloemfontein",
-      "start": "2026-12-05T11:20:00\u002B02:00",
-      "end": "2026-12-05T12:05:00\u002B02:00",
-      "track": "Track 1",
+      "start": "2026-12-05T10:45:00\u002B02:00",
+      "end": "2026-12-05T11:30:00\u002B02:00",
+      "track": "Room 2",
       "speakerIds": [
-        "niels-berglund"
+        "viwe-mqaqa"
       ],
       "note": null,
       "kind": "session",
       "hasAbstract": true,
-      "content": "sessions/bloemfontein-the-agent-is-just-a-loop-building-ai-agents-in-c-with-microsoft-agent-framework.md"
+      "content": "sessions/bloemfontein-open-all-the-way-down-open-source-ai-from-models-to-chips.md"
+    },
+    {
+      "id": "bloemfontein-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains",
+      "title": "Arduino Meets Its Sharper Half: An Edge HMI on Two Brains",
+      "cityId": "bloemfontein",
+      "start": "2026-12-05T11:40:00\u002B02:00",
+      "end": "2026-12-05T12:25:00\u002B02:00",
+      "track": "Room 1",
+      "speakerIds": [
+        "allan-pead"
+      ],
+      "note": null,
+      "kind": "session",
+      "hasAbstract": true,
+      "content": "sessions/bloemfontein-arduino-meets-its-sharper-half-an-edge-hmi-on-two-brains.md"
     },
     {
       "id": "bloemfontein-stop-shipping-agents-on-vibes-continuous-quality-monitoring-for-net-ai-agents-with-amazon-bedrock",
       "title": "Stop Shipping Agents on Vibes: Continuous Quality Monitoring for .NET AI Agents with Amazon Bedrock",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T11:20:00\u002B02:00",
-      "end": "2026-12-05T12:05:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-12-05T11:40:00\u002B02:00",
+      "end": "2026-12-05T12:25:00\u002B02:00",
+      "track": "Room 2",
       "speakerIds": [
         "adeline-makokha"
       ],
@@ -813,27 +813,40 @@
       "content": "sessions/bloemfontein-stop-shipping-agents-on-vibes-continuous-quality-monitoring-for-net-ai-agents-with-amazon-bedrock.md"
     },
     {
-      "id": "bloemfontein-bringing-the-edge-into-focus",
-      "title": "Bringing the Edge Into Focus",
+      "id": "bloemfontein-lunch",
+      "title": "Lunch",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T12:15:00\u002B02:00",
-      "end": "2026-12-05T13:00:00\u002B02:00",
-      "track": "Track 1",
+      "start": "2026-12-05T12:30:00\u002B02:00",
+      "end": "2026-12-05T13:30:00\u002B02:00",
+      "track": null,
+      "speakerIds": [],
+      "note": null,
+      "kind": "general",
+      "hasAbstract": false,
+      "content": "sessions/bloemfontein-lunch.md"
+    },
+    {
+      "id": "bloemfontein-one-model-many-voices-on-device-ai-characters-with-blazor-and-lora",
+      "title": "One Model, Many Voices: On-Device AI Characters with Blazor and LoRA",
+      "cityId": "bloemfontein",
+      "start": "2026-12-05T13:30:00\u002B02:00",
+      "end": "2026-12-05T14:15:00\u002B02:00",
+      "track": "Room 1",
       "speakerIds": [
-        "allan-pead"
+        "matthew-leibowitz"
       ],
       "note": null,
       "kind": "session",
       "hasAbstract": true,
-      "content": "sessions/bloemfontein-bringing-the-edge-into-focus.md"
+      "content": "sessions/bloemfontein-one-model-many-voices-on-device-ai-characters-with-blazor-and-lora.md"
     },
     {
       "id": "bloemfontein-mcp-is-not-a-magic-word-what-it-means-for-software-architecture",
       "title": "MCP is not a magic word: What it means for Software Architecture",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T12:15:00\u002B02:00",
-      "end": "2026-12-05T13:00:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-12-05T13:30:00\u002B02:00",
+      "end": "2026-12-05T14:15:00\u002B02:00",
+      "track": "Room 2",
       "speakerIds": [
         "felicia-sephodi"
       ],
@@ -843,55 +856,12 @@
       "content": "sessions/bloemfontein-mcp-is-not-a-magic-word-what-it-means-for-software-architecture.md"
     },
     {
-      "id": "bloemfontein-lunch",
-      "title": "Lunch",
-      "cityId": "bloemfontein",
-      "start": "2026-12-05T13:00:00\u002B02:00",
-      "end": "2026-12-05T14:00:00\u002B02:00",
-      "track": null,
-      "speakerIds": [],
-      "note": null,
-      "kind": "general",
-      "hasAbstract": false,
-      "content": "sessions/bloemfontein-lunch.md"
-    },
-    {
-      "id": "bloemfontein-contributing-to-open-source-as-a-net-developer",
-      "title": "Contributing to open source as a .NET developer",
-      "cityId": "bloemfontein",
-      "start": "2026-12-05T14:00:00\u002B02:00",
-      "end": "2026-12-05T14:45:00\u002B02:00",
-      "track": "Track 1",
-      "speakerIds": [
-        "veliswa-boya"
-      ],
-      "note": null,
-      "kind": "session",
-      "hasAbstract": true,
-      "content": "sessions/bloemfontein-contributing-to-open-source-as-a-net-developer.md"
-    },
-    {
-      "id": "bloemfontein-human-approved-ai-agents-in-production-architecture-lessons-from-a-working-crm",
-      "title": "Human-approved AI agents in production: architecture lessons from a working CRM",
-      "cityId": "bloemfontein",
-      "start": "2026-12-05T14:00:00\u002B02:00",
-      "end": "2026-12-05T14:45:00\u002B02:00",
-      "track": "Track 2",
-      "speakerIds": [
-        "wesley-sing"
-      ],
-      "note": null,
-      "kind": "session",
-      "hasAbstract": true,
-      "content": "sessions/bloemfontein-human-approved-ai-agents-in-production-architecture-lessons-from-a-working-crm.md"
-    },
-    {
       "id": "bloemfontein-beyond-the-prompt-exploring-ai-assisted-game-development-with-net",
       "title": "Beyond the Prompt: Exploring AI-Assisted Game Development with .NET",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T14:55:00\u002B02:00",
-      "end": "2026-12-05T15:40:00\u002B02:00",
-      "track": "Track 1",
+      "start": "2026-12-05T14:25:00\u002B02:00",
+      "end": "2026-12-05T15:10:00\u002B02:00",
+      "track": "Room 1",
       "speakerIds": [
         "neil-thompson"
       ],
@@ -904,9 +874,9 @@
       "id": "bloemfontein-secure-by-design-usable-by-default-in-the-age-of-ai",
       "title": "Secure by design, usable by default, in the age of AI",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T14:55:00\u002B02:00",
-      "end": "2026-12-05T15:40:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-12-05T14:25:00\u002B02:00",
+      "end": "2026-12-05T15:10:00\u002B02:00",
+      "track": "Room 2",
       "speakerIds": [
         "dr-rendani-kruger"
       ],
@@ -916,45 +886,34 @@
       "content": "sessions/bloemfontein-secure-by-design-usable-by-default-in-the-age-of-ai.md"
     },
     {
-      "id": "bloemfontein-session-to-be-announced-1550-track-1",
-      "title": "Session to be announced",
+      "id": "bloemfontein-from-prompt-to-polish-live-coding-with-github-copilot-and-blazor-webassembly",
+      "title": "From Prompt to Polish: Live Coding with GitHub Copilot and Blazor WebAssembly",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T15:50:00\u002B02:00",
-      "end": "2026-12-05T16:35:00\u002B02:00",
-      "track": "Track 1",
-      "speakerIds": [],
-      "note": null,
-      "kind": "general",
-      "hasAbstract": false,
-      "content": "sessions/bloemfontein-session-to-be-announced-1550-track-1.md"
-    },
-    {
-      "id": "bloemfontein-the-privacy-firewall-keeping-pastoral-notes-away-from-the-finance-office-with-row-level-security",
-      "title": "The privacy firewall: keeping pastoral notes away from the finance office with row-level security",
-      "cityId": "bloemfontein",
-      "start": "2026-12-05T16:05:00\u002B02:00",
-      "end": "2026-12-05T16:20:00\u002B02:00",
-      "track": "Track 2",
+      "start": "2026-12-05T15:20:00\u002B02:00",
+      "end": "2026-12-05T16:05:00\u002B02:00",
+      "track": "Room 1",
       "speakerIds": [
-        "wesley-sing"
+        "matthew-leibowitz"
       ],
       "note": null,
       "kind": "session",
       "hasAbstract": true,
-      "content": "sessions/bloemfontein-the-privacy-firewall-keeping-pastoral-notes-away-from-the-finance-office-with-row-level-security.md"
+      "content": "sessions/bloemfontein-from-prompt-to-polish-live-coding-with-github-copilot-and-blazor-webassembly.md"
     },
     {
-      "id": "bloemfontein-open-q-a-with-the-lightning-speakers",
-      "title": "Open Q\u0026A with the lightning speakers",
+      "id": "bloemfontein-honey-i-shrunk-the-runtime-net-on-microcontrollers",
+      "title": "Honey, I Shrunk the Runtime: .NET on Microcontrollers",
       "cityId": "bloemfontein",
-      "start": "2026-12-05T16:20:00\u002B02:00",
-      "end": "2026-12-05T16:35:00\u002B02:00",
-      "track": "Track 2",
-      "speakerIds": [],
+      "start": "2026-12-05T15:20:00\u002B02:00",
+      "end": "2026-12-05T16:05:00\u002B02:00",
+      "track": "Room 2",
+      "speakerIds": [
+        "allan-pead"
+      ],
       "note": null,
-      "kind": "general",
-      "hasAbstract": false,
-      "content": "sessions/bloemfontein-open-q-a-with-the-lightning-speakers.md"
+      "kind": "session",
+      "hasAbstract": true,
+      "content": "sessions/bloemfontein-honey-i-shrunk-the-runtime-net-on-microcontrollers.md"
     }
   ],
   "speakers": [
@@ -1031,20 +990,6 @@
       "hasBio": true,
       "content": "speakers/andrew-collier.md",
       "image": "speakers/andrew-collier.jpg"
-    },
-    {
-      "id": "chiedza-kapfunde",
-      "name": "Chiedza Kapfunde",
-      "tagline": "Python Tutor \u0026 Junior Software Developer",
-      "cityIds": [
-        "cape-town"
-      ],
-      "links": [
-        "https://www.linkedin.com/in/chiedza-kapfunde-2154b7258/"
-      ],
-      "hasBio": true,
-      "content": "speakers/chiedza-kapfunde.md",
-      "image": "speakers/chiedza-kapfunde.jpg"
     },
     {
       "id": "dean-martin",
@@ -1321,8 +1266,7 @@
       "tagline": "Software/AI Architect Lead, Derivco | Microsoft AI MVP",
       "cityIds": [
         "durban",
-        "cape-town",
-        "bloemfontein"
+        "cape-town"
       ],
       "links": [
         "https://x.com/nielsberglund",
@@ -1410,20 +1354,18 @@
       "image": "speakers/uvaan-covenden.png"
     },
     {
-      "id": "veliswa-boya",
-      "name": "Veliswa Boya",
-      "tagline": "Developer Advocate at AWS",
+      "id": "viwe-mqaqa",
+      "name": "Viwe Mqaqa",
+      "tagline": "Lecturer and PhD Researcher | Central University of Technology, Free State",
       "cityIds": [
         "bloemfontein"
       ],
       "links": [
-        "https://x.com/Vel12171",
-        "https://www.linkedin.com/in/veliswa-boya/",
-        "https://dev.to/vel12171"
+        "https://www.linkedin.com/in/viwemqaqa/"
       ],
       "hasBio": true,
-      "content": "speakers/veliswa-boya.md",
-      "image": "speakers/veliswa-boya.jpg"
+      "content": "speakers/viwe-mqaqa.md",
+      "image": "speakers/viwe-mqaqa.jpg"
     },
     {
       "id": "wayne-munro",
@@ -1445,8 +1387,7 @@
       "tagline": "Founder, Appetite Technology. Builds Naya CRM.",
       "cityIds": [
         "durban",
-        "cape-town",
-        "bloemfontein"
+        "cape-town"
       ],
       "links": [
         "https://www.linkedin.com/in/wesley-sing-73b0ab31/"

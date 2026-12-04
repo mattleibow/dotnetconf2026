@@ -1,0 +1,5 @@
+# From Prompt to Polish: Live Coding with GitHub Copilot and Blazor WebAssembly
+
+In this 45-minute live-coding session, we’ll build an interactive space quiz with .NET 11, C# 15, and ASP.NET Core Blazor WebAssembly, using the GitHub Copilot app as our development workspace. Because Blazor WebAssembly runs .NET directly in the browser, the quiz will need no backend server. We’ll write components and app logic in C#, and the browser will handle the progress bar, scoring, animated feedback, and results screen. Starting from an empty folder, we’ll guide Copilot from one detailed prompt to a working app and see how much a coding agent can handle.
+
+Next, we’ll run the quiz in the app’s integrated browser, play through it to check that it works, and look at the generated Razor components, C#, and CSS to understand what Copilot built. Then we’ll use the element picker to choose a specific part of the UI and refine it with natural language while keeping it accessible and supporting both light and dark themes. Along the way, you’ll learn practical ways to prompt, review, and iterate with an AI coding agent while staying in control of your code.
