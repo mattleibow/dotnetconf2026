@@ -8,8 +8,8 @@
 
 **Speakers' room:** Across from the Sanlam Auditorium
 
-Sessions are no longer in the Japie van Lill Auditorium.
+*Please note that the sessions are no longer in the Japie van Lill Auditorium.*
 
-**Parking:** Secure, covered underground parking is available at the BHP Billiton Building, next to the session rooms. The entrance is at the Product Development Technology Station.
+**Parking:** We now have access to parking at the BHP Billiton Building, right next to the session rooms. This is secure, covered underground parking, so you don't need to walk from the main campus. The parking entrance is at the Product Development Technology Station.
 
-Parking entrance map: https://maps.app.goo.gl/M5pYaoJxrThECm6eA
+Parking Entrance: https://maps.app.goo.gl/M5pYaoJxrThECm6eA

@@ -37,9 +37,9 @@ dotnet run data/ImportConference.cs
 
 It deletes and rewrites `conference/`. Review the changes with `git diff`; if a run fails or the site is down, `git restore data/conference` brings the previous snapshot back.
 
-The current site no longer has registration links for completed cities, so the importer currently fails on those cards. It also infers lightning-talk end times from the next start rather than the published duration.
+Completed cities show "Event Completed" instead of a ticket link, so their `registrationUrl` is `null`. Lightning-talk end times use each talk's published duration (`· 15 min`); without one, a talk ends when the next starts.
 
-The importer only reads the first venue and full-width schedule paragraphs. The Bloemfontein room names and parking details in the snapshot therefore need to be checked and updated manually.
+Venue Markdown is the address followed by any extra venue paragraphs (rooms, speakers' room, parking) and extra links such as the parking entrance. Full-width agenda entries keep non-speaker lines as the `note` (for example `Lecture 4` or `Room 1: Engineering Technology Building (ETB)`), and a `Room 1: …` line also sets the `track`.
 
 Speaker references and biographies use exact name matches first, then a unique case-insensitive contains match (in either direction) to tolerate differences such as a `Dr` prefix. Contains matches are logged; ambiguous matches stop the import.
 

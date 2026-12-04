@@ -145,6 +145,7 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
     };
 
     // Each city has a venue card ("Durban - November 21, 2026") and a registration card.
+    // Completed cities replace the ticket link with "Event Completed", so registration is optional.
     async Task AddCitiesAndVenuesAsync(IDocument page)
     {
         var venueCards = page.QuerySelectorAll(".venue-card");
@@ -164,12 +165,52 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
             var registration = page.QuerySelectorAll(".register-card").Single(node => Text(node, "h3") == cityName);
             var (latitude, longitude) = VenueCoordinates[venueId];
 
-            conference.Cities.Add(new(cityId, cityName, date, venueId, Href(registration)));
+            var ticketLink = registration.QuerySelector("a[href]");
+
+            conference.Cities.Add(new(cityId, cityName, date, venueId,
+                ticketLink is null ? null : Absolute(ticketLink.GetAttribute("href")!)));
 
             conference.Venues.Add(new(venueId, venueName, cityId, address, latitude, longitude, Href(card),
-                await WriteMarkdownAsync("venues", venueId, venueName, address),
+                await WriteMarkdownAsync("venues", venueId, venueName, VenueDetails(card, address)),
                 await WriteImageAsync(card, "venues", venueId)));
         }
+    }
+
+    // The address, then any extra paragraphs (rooms, parking) and extra links after "View Map".
+    string VenueDetails(IElement card, string address)
+    {
+        List<string> paragraphs = [address];
+
+        foreach (var paragraph in card.QuerySelectorAll("p").Skip(1))
+        {
+            var markdown = InlineMarkdown(paragraph);
+            if (markdown.Length > 0)
+                paragraphs.Add(markdown);
+        }
+
+        foreach (var link in card.QuerySelectorAll("a[href]").Skip(1))
+            paragraphs.Add($"{Regex.Replace(link.TextContent, @"\s+", " ").Trim()}: {Absolute(link.GetAttribute("href")!)}");
+
+        return string.Join("\n\n", paragraphs);
+    }
+
+    // Keeps <strong> and <em> as Markdown emphasis; everything else becomes plain text.
+    static string InlineMarkdown(INode node)
+    {
+        var text = new StringBuilder();
+        foreach (var child in node.ChildNodes)
+        {
+            text.Append(child switch
+            {
+                IElement { LocalName: "strong" or "b" } element => $"**{InlineMarkdown(element).Trim()}**",
+                IElement { LocalName: "em" or "i" } element when element.TextContent.Trim().Length > 0
+                    => $"*{InlineMarkdown(element).Trim()}*",
+                IElement element => InlineMarkdown(element),
+                _ => child.TextContent,
+            });
+        }
+
+        return Regex.Replace(text.ToString(), @"\s+", " ").Trim();
     }
 
     // Speakers are listed per city. Someone speaking in several cities is stored once, with all their cities.
@@ -217,9 +258,14 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
         foreach (var (key, cityName) in Cities)
         {
             var city = conference.Cities.Single(c => c.Name == cityName);
-            var entries = Required(page, $"#{key}-schedule").QuerySelectorAll(".schedule-item, .schedule-full-width");
+            var schedule = Required(page, $"#{key}-schedule");
+            var entries = schedule.QuerySelectorAll(".schedule-item, .schedule-full-width");
             if (entries.Length == 0)
                 throw new InvalidOperationException($"No agenda entries for {cityName}.");
+
+            // Short track names used by this city's per-track entries, such as "Room 1".
+            HashSet<string> tracks = [.. schedule.QuerySelectorAll(".schedule-track-label")
+                .Select(label => Regex.Replace(label.TextContent, @"\s+", " ").Trim())];
 
             foreach (var entry in entries)
             {
@@ -235,13 +281,22 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
                     continue;
                 }
 
-                // Full-width entries sometimes use the speaker line for a note instead, such as "Lecture 4" for lunch.
-                var speakerLine = entry.QuerySelector("p")?.TextContent.Trim();
+                string? speakerLine = entry.QuerySelector("p")?.TextContent.Trim();
                 string? note = null;
-                if (entry.ClassList.Contains("schedule-full-width") && speakerLine is not null && !AreKnownSpeakers(speakerLine))
+
+                // Full-width entries can have several lines: speakers, a subtitle ("Dean, Faculty of ..."),
+                // or a location ("Lecture 4", "Room 1: Engineering Technology Building (ETB)").
+                // Lines that aren't speakers become the note; "Room 1: ..." also sets the track.
+                if (entry.ClassList.Contains("schedule-full-width"))
                 {
-                    note = speakerLine;
-                    speakerLine = null;
+                    var lines = entry.QuerySelectorAll("p")
+                        .Select(p => Regex.Replace(p.TextContent, @"\s+", " ").Trim())
+                        .Where(line => line.Length > 0).ToList();
+
+                    speakerLine = lines.FirstOrDefault(AreKnownSpeakers);
+                    var notes = lines.Where(line => line != speakerLine).ToList();
+                    note = notes.Count == 0 ? null : string.Join("; ", notes);
+                    track ??= notes.Select(line => line.Split(':', 2)[0].Trim()).FirstOrDefault(tracks.Contains);
                 }
 
                 await AddSessionAsync(city, title, start, end, track, speakerLine, note);
@@ -249,7 +304,8 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
         }
     }
 
-    // Lightning talks only list a start time. Each ends when the next starts; the last ends with the slot.
+    // Lightning talks list a start time and a duration ("Name · 15 min"). Without a duration,
+    // a talk ends when the next one starts, and the last one ends with the slot.
     async Task AddLightningTalksAsync(City city, string slotTitle, TimeOnly slotStart, TimeOnly slotEnd,
         string? track, IHtmlCollection<IElement> talks)
     {
@@ -257,7 +313,9 @@ sealed class ContentBuilder(string folder, HttpClient http, Uri sourceUrl, Cance
         {
             var talk = talks[index];
             var start = ParseTime(talk.GetAttribute("data-time")!);
-            var end = index + 1 < talks.Length ? ParseTime(talks[index + 1].GetAttribute("data-time")!) : slotEnd;
+            var duration = Regex.Match(talk.QuerySelector("small")?.TextContent ?? "", @"(\d+)\s*min\b");
+            var end = duration.Success ? start.AddMinutes(int.Parse(duration.Groups[1].Value, CultureInfo.InvariantCulture))
+                : index + 1 < talks.Length ? ParseTime(talks[index + 1].GetAttribute("data-time")!) : slotEnd;
 
             if (start < slotStart || end > slotEnd || end <= start)
                 throw new InvalidOperationException($"Invalid lightning slot in {slotTitle}.");
@@ -652,7 +710,8 @@ static class Content
 sealed record Conference(int SchemaVersion, string Name, string SourceUrl, string TimeZone,
     List<City> Cities, List<Session> Sessions, List<Speaker> Speakers, List<Venue> Venues, List<Sponsor> Sponsors);
 
-sealed record City(string Id, string Name, string Date, string VenueId, string RegistrationUrl);
+// RegistrationUrl is null once a city's event has completed and the site removes its ticket link.
+sealed record City(string Id, string Name, string Date, string VenueId, string? RegistrationUrl);
 
 // Kind is "session" for talks with speakers, or "general" for registration, breaks and so on.
 sealed record Session(string Id, string Title, string CityId, string Start, string End, string? Track,
