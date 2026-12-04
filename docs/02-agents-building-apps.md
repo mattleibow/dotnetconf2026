@@ -12,9 +12,9 @@ Run [`00-prepare-demo.prompt.md`](../.github/prompts/00-prepare-demo.prompt.md).
 
 Run [`01-explore-app.prompt.md`](../.github/prompts/01-explore-app.prompt.md):
 
-1. Reuse an app known to come from this workspace/branch, set Agenda to All Sessions, and find the **.NET MAUI** talk in the selected city using its actual AutomationId.
+1. Reuse an app known to come from this workspace/branch, select **Bloemfontein**, set Agenda to All Sessions, and find the 10:45 **.NET MAUI** talk using its actual AutomationId.
 2. Add it with `favorite-button` only if not already saved; inspect `maui devflow storage preferences list` for its ID in `favorites`.
-3. Open its speaker link, confirm the profile loaded, and take a screenshot.
+3. Open Matthew Leibowitz's speaker link, confirm his profile and Bloemfontein sessions loaded, and take a screenshot.
 4. Return to Agenda, clear search, set **Showing: Favourites**, and confirm the saved session is visible. Leave the app running.
 
 | Surface | What to show |

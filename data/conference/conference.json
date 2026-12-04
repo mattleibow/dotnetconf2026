@@ -730,7 +730,7 @@
       "end": "2026-12-05T09:50:00\u002B02:00",
       "track": "Room 1",
       "speakerIds": [],
-      "note": "Dean, Faculty of Engineering, Built Environment and Information Technology; Room 1: Japie van Lill Auditorium",
+      "note": "Dean, Faculty of Engineering, Built Environment and Information Technology; Room 1: Engineering Technology Building (ETB)",
       "kind": "general",
       "hasAbstract": false,
       "content": "sessions/bloemfontein-welcome-by-prof-em-masinde.md"
@@ -747,7 +747,7 @@
         "matthew-leibowitz",
         "neil-thompson"
       ],
-      "note": "Room 1: Japie van Lill Auditorium",
+      "note": "Room 1: Engineering Technology Building (ETB)",
       "kind": "session",
       "hasAbstract": false,
       "content": "sessions/bloemfontein-keynote-welcome-to-net-11.md"
