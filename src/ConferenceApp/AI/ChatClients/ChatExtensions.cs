@@ -48,7 +48,9 @@ public static class ChatExtensions
         var configuration = services.GetRequiredService<IConfiguration>();
         var loggerFactory = services.GetRequiredService<ILoggerFactory>();
 
-        var creds = new ApiKeyCredential(configuration["AI_GATEWAY_KEY"] ?? "");
+        // ApiKeyCredential rejects empty keys; without the Aspire gateway the request fails and falls back on-device.
+        var gatewayKey = configuration["AI_GATEWAY_KEY"];
+        var creds = new ApiKeyCredential(string.IsNullOrEmpty(gatewayKey) ? "unset" : gatewayKey);
 
         var options = new OpenAIClientOptions
         {
